@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh; /* ganti height: 100% jadi ini */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* ganti center jadi flex-start */
+    align-items: center;
+    background-color: #0B2542;
+}
+
+header {
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.card {
+    width: 35%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    gap: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.473);
+}
+
+img {
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    margin-top: -85px;
+    margin-bottom: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.473);
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0B2542;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4A5568;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    grid-template-rows: repeat(3, max-content);
+    gap: 10px;
+}
+
+h4 {
+    width: max-content;
+    height: max-content;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: #b1cfff;
+    color: #0B2542;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h4:hover {
+    background-color: #b1cfffa9;
+}
+
+h4:active {
+    transform: scale(1.05);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.473);
+}
+
+button {
+    background-color: #25D366;
+    padding: 8px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    width: 100%;
+    font-size: large;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.473);
+    border: none;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.473);
+}
+
+button:active {
+    transform: scale(0.98);
+    box-shadow: none;
+}
+
+@keyframes rotasi {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.profile.play {
+    animation: rotasi 1s;
+}
+
+.profile:hover {
+    transform: scale(1.05);
+}
+
+.profile:active {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%; /* di HP jadi lebar, nggak 35% lagi */
+    }
+}
